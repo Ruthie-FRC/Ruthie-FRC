@@ -1,6 +1,7 @@
 ## Hi! I'm Ruthie-FRC
 
-I'm a programmer for FRC 5892 Energy HEROs and a CSA.
+I'm a programmer for FRC 6243 Energy NERDs and a CSA.
+
 
 I stay up too late doing code and math stuff and occasionally make somewhat cool things. 
 
